@@ -46,3 +46,14 @@ streamlit run app.py
 - Scikit-learn
 - Joblib
 - Streamlit
+
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction.png)
+
+### Model Performance
+![Model Performance](screenshots/performance.png)
