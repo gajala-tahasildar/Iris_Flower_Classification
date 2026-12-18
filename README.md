@@ -53,7 +53,7 @@ streamlit run app.py
 ![Home Page](screenshots/homepage.png)
 
 ### Prediction Result
-![Prediction Result](screenshots/prediction.png)
+![Iris Flower Prediction](screenshots/predication.png)
 
 ### Model Performance
 ![Model Performance](screenshots/performance.png)
