@@ -50,7 +50,7 @@ streamlit run app.py
 ## Application Screenshots
 
 ### Home Page
-![Home Page](screenshots/homepage.png)
+![Iris Application Home Page](screenshots/home_page.png)
 
 ### Prediction Result
 ![Iris Flower Prediction](screenshots/predication.png)
